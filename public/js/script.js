@@ -8,12 +8,12 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 
 const nav = document.querySelector('header.nav');
 if (nav) {
-  nav.innerHTML = `<a class="logo" href="index.html">RIVALS ARENA</a>${L.map(([f, n]) => `<a href="${f}.html" class="${f === pag ? 'on' : ''}">${n}</a>`).join('')}<div class="dir"><span>🌐</span><a class="btn" href="login.html">Login</a><img src="img/rivals-arena-logo-trans.png" alt="logo"></div>`;
+  nav.innerHTML = `<a class="logo" href="index.html"><img src="img/rivals-arena-logo-trans.png" alt="logo"></a>${L.map(([f, n]) => `<a href="${f}.html" class="${f === pag ? 'on' : ''}">${n}</a>`).join('')}<div class="dir"><span>🌐</span><a class="btn" href="login.html">Login</a></div>`;
 }
 
 const foot = document.querySelector('footer.foot');
 if (foot) {
-  foot.innerHTML = `<a class="logo" href="index.html">RIVALS ARENA</a><nav><a href="ranking.html">Ranking</a><a href="campeonatos.html">Equipes</a><a href="#">Nos contate</a></nav><a class="topo" href="#" aria-label="Voltar ao topo"></a>`;
+  foot.innerHTML = `<a class="logo" href="index.html"><img src="img/rivals-arena-logo-trans.png" alt="logo"></a><nav><a href="ranking.html">Ranking</a><a href="campeonatos.html">Equipes</a><a href="#">Nos contate</a></nav><a class="topo" href="#" aria-label="Voltar ao topo"></a>`;
 }
 
 const R = document.getElementById('rank');
